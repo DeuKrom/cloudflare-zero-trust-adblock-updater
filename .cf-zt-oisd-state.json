@@ -4,507 +4,514 @@
   "rule_name": "OISD Small Auto Block",
   "source_url": "https://small.oisd.nl",
   "chunk_size": 1000,
-  "last_sync_at": "2026-12-29T10:26:48Z",
-  "source_hash": "034cb4a3c8128a0c0d0740cad50b310b16d6f45938517ffe0f1e003e9f2de880",
-  "raw_source_hash": "29789584e0fef963dee569b855ca02c4f73b0edb2c2f67a84664204a6a0514f6",
-  "domain_count": 70895,
+  "last_sync_at": "2026-12-30T10:19:35Z",
+  "source_hash": "f799a1969d3a3bd1d885214764c48dc27343f72e24208ccd8c4da1095135b674",
+  "raw_source_hash": "118b2dca79107115c4044775bf0e491e4bf3166b7836225892a43ae3b7d08811",
+  "domain_count": 71168,
   "chunks": [
     {
       "index": 1,
       "name": "oisd-small-auto-001",
       "cloudflare_list_id": "79ae566d-12a4-4bc8-9117-43cbaa595c47",
       "item_count": 1000,
-      "chunk_hash": "9c27d24e6f46c5576c8bcdf1a1fc03652021de98f23e5e9d8d49f61f3decabed"
+      "chunk_hash": "abac594645385ca9601045f6e381a88208f13ac24412cbe328ad9060d0e7a84d"
     },
     {
       "index": 2,
       "name": "oisd-small-auto-002",
       "cloudflare_list_id": "17d1a79e-84fc-4726-a2ff-cc61f8454230",
       "item_count": 1000,
-      "chunk_hash": "ea7b8f3d86d7eebdd61b735a7c4332b433c6844fdf92a467dad55ea72f78a094"
+      "chunk_hash": "423c1644bf9dfeaab393d8b0c45abd26607885dd9b5ed639bba7d371dcfbdff4"
     },
     {
       "index": 3,
       "name": "oisd-small-auto-003",
       "cloudflare_list_id": "854a5e11-02c6-4add-9c10-0ba3ff779bf1",
       "item_count": 1000,
-      "chunk_hash": "f45d9fe8d7def84dc482ab4c44f38129da93483478b0f16ceea84626647b902a"
+      "chunk_hash": "a3fb71e06137fb41949ae535ecf2fd6d1f4a8d3863d33cc1d8fb0d8981f8f7e6"
     },
     {
       "index": 4,
       "name": "oisd-small-auto-004",
       "cloudflare_list_id": "3d49fbcc-6465-49f9-bdc8-39a1439bf24c",
       "item_count": 1000,
-      "chunk_hash": "923998642b2c29b8c580278b608cefc776813053043c077a0ff72194f384d25a"
+      "chunk_hash": "b24d530a3db06ddb27e09da17a553d204eb912a5cc7d339f98facc32622da38d"
     },
     {
       "index": 5,
       "name": "oisd-small-auto-005",
       "cloudflare_list_id": "2b9d5c1e-a10f-45d2-902a-e27a8b42de7a",
       "item_count": 1000,
-      "chunk_hash": "0c1f15867ad08da693167457e9f53aa3e8fbeea54583d6d28ed0cb2595452b18"
+      "chunk_hash": "ca292d0d35ed5c8a70f6a0b6a3524d9aa51040da6625a5f9515948904a36d92c"
     },
     {
       "index": 6,
       "name": "oisd-small-auto-006",
       "cloudflare_list_id": "cca48912-ed60-4c21-a498-df1d24367309",
       "item_count": 1000,
-      "chunk_hash": "af171c3bb509e1646dcadde36714e70c3f6130dea5394962143e015fd9e75dc3"
+      "chunk_hash": "fde97f5685c47fe61de19d283c5826f08d3efc4fab0dc6b6d31ca398cc77cbb5"
     },
     {
       "index": 7,
       "name": "oisd-small-auto-007",
       "cloudflare_list_id": "4e98939f-9a10-410b-8829-b50ffa43a37d",
       "item_count": 1000,
-      "chunk_hash": "8ab8b53b3fca56f1f5dbb57fc8fb5581d042826af059dd24b148ada73634d41b"
+      "chunk_hash": "c2ae45a145ba8048b9d8a07ea137f0511b3ca11424457c4cc0cf57f1f0368cf7"
     },
     {
       "index": 8,
       "name": "oisd-small-auto-008",
       "cloudflare_list_id": "bdeb4d3f-86bc-4f9a-b498-d039b14f67bc",
       "item_count": 1000,
-      "chunk_hash": "a02153eb1b4697c31c0afe12c2316b438ffb3fb7ff64f0b0677eadbab438a90b"
+      "chunk_hash": "5a94523aba7c2915fd146dc48b38a851b228049d52333988a3865c56b14dc6cd"
     },
     {
       "index": 9,
       "name": "oisd-small-auto-009",
       "cloudflare_list_id": "c712c0be-757d-4a97-af82-af65e866a86f",
       "item_count": 1000,
-      "chunk_hash": "9468fa3074d348af282d4e36d1c955cd424147c380a4b1f2a7766d9f92efacb4"
+      "chunk_hash": "f600b65194295e0edea7f1355389b64f5c6c813829f2b80e5aa221f028cd2d0f"
     },
     {
       "index": 10,
       "name": "oisd-small-auto-010",
       "cloudflare_list_id": "50d173a8-a010-4654-9eac-c72074b62c3e",
       "item_count": 1000,
-      "chunk_hash": "e541da42367150ce6c5a33e2945e764e15c497ff3eaad49ee3134aee7adbc74b"
+      "chunk_hash": "e6ac33e38578a52e88a15adb6674364d5acbee32199ad0c190267f0e4412e783"
     },
     {
       "index": 11,
       "name": "oisd-small-auto-011",
       "cloudflare_list_id": "d0a068bc-aa8a-41ec-92cc-7cc4d22f65a2",
       "item_count": 1000,
-      "chunk_hash": "78dd4b55a994fb3e517c533781423498d469eacb831e7763702db12abca7c740"
+      "chunk_hash": "4f6c4b89be82596a878d0e945a91ab60cc6c4dc51fb5d184e65ac1237917517d"
     },
     {
       "index": 12,
       "name": "oisd-small-auto-012",
       "cloudflare_list_id": "b69c9b62-e9bb-4023-b6b5-c0080d51f484",
       "item_count": 1000,
-      "chunk_hash": "9037cda32e2d7a336e8219011dc6846323d9dcffa6b6f6248b11a4b618695177"
+      "chunk_hash": "896a6d3d6084574c321ab8a295a3d9de033c66723e50c790e0941d819453002d"
     },
     {
       "index": 13,
       "name": "oisd-small-auto-013",
       "cloudflare_list_id": "6a749e93-edc2-42a2-ad4a-de901c721249",
       "item_count": 1000,
-      "chunk_hash": "9aced72dcc9463dfcbd900487da51e11aacad8bedfc4c4fc4ef2f2eafd7298bc"
+      "chunk_hash": "34622450381d5b07a9b538670d107c26c499e6250745f624ecfb04d9575ee61e"
     },
     {
       "index": 14,
       "name": "oisd-small-auto-014",
       "cloudflare_list_id": "2c2f4a5e-b393-4cea-8083-18644a7ae767",
       "item_count": 1000,
-      "chunk_hash": "3d3e833147bce5843c2bd9e6539a5dbe1351b8abde8224a4ec503d86ce80d259"
+      "chunk_hash": "c21bd9f260e19e0413175ec13b6c97cc368b0f805a3ff2a996cb74220bd982da"
     },
     {
       "index": 15,
       "name": "oisd-small-auto-015",
       "cloudflare_list_id": "cb9bee92-8cbf-45a5-9599-8061bcf3c0cd",
       "item_count": 1000,
-      "chunk_hash": "f5e6ed49562a3f43e3af6e19223d914029a483a2eb7bc6563feeda264b6c3656"
+      "chunk_hash": "2bc8e6ab83980dabeb511145df8f3c98176253eb6ae7fefb509d0cd823de588f"
     },
     {
       "index": 16,
       "name": "oisd-small-auto-016",
       "cloudflare_list_id": "262d1fea-e7bd-4be6-923c-b5b7e83fcb4e",
       "item_count": 1000,
-      "chunk_hash": "0a950154cb30c8ea8fc067feb652f0c0834ece250bf4ef8403d48b2cff8fd419"
+      "chunk_hash": "8f4823d45297ea26794d775b4910a816dc49b289f7eb6b927d86ac7170914b05"
     },
     {
       "index": 17,
       "name": "oisd-small-auto-017",
       "cloudflare_list_id": "793ac8fa-9ca6-4f11-957b-bb0c1f9b7c27",
       "item_count": 1000,
-      "chunk_hash": "ff764857403f4bef8c90ca79de958831353f61151291ccbdc49faa8c669cf6c0"
+      "chunk_hash": "b337e3216d648fe985a168ad542677fc3330b413f643ec62a98efe7c4c91003b"
     },
     {
       "index": 18,
       "name": "oisd-small-auto-018",
       "cloudflare_list_id": "f00a7464-0123-4b4b-94c8-4e8fe7c53344",
       "item_count": 1000,
-      "chunk_hash": "32063a576c869c633f3e3579db2a93b42e2fbdece06eb4bf490dc3f5f7f5e7bb"
+      "chunk_hash": "0ed6b6f1a12e3aff6538498e02abcd51106b67b963efbf0e26db57fc9c3bd18e"
     },
     {
       "index": 19,
       "name": "oisd-small-auto-019",
       "cloudflare_list_id": "c3e42521-1d5b-4e7a-8635-a1c06e5eb9da",
       "item_count": 1000,
-      "chunk_hash": "99a5c704df7288fed28a95d4eda3692aa1511afe92d870c38c84fa005867d655"
+      "chunk_hash": "e3390b367bc020c9d75dabf92ec4151a725c8f425f08076be5835d7c74aab109"
     },
     {
       "index": 20,
       "name": "oisd-small-auto-020",
       "cloudflare_list_id": "1fc2af01-634a-4d74-bd75-4a90d7018dd9",
       "item_count": 1000,
-      "chunk_hash": "e94628c3932a5fcead023c5f1041a3c65515765af8f2f67f60868370f526daf5"
+      "chunk_hash": "1b4d6111b74af7f272740556cc266f9025ca8474bd796a385aaa691705121a04"
     },
     {
       "index": 21,
       "name": "oisd-small-auto-021",
       "cloudflare_list_id": "d2497eda-f4de-4bd3-91ae-927d54f511d4",
       "item_count": 1000,
-      "chunk_hash": "0a90739661bcea67719baffe57c8084f901ffecb3f8c4a90857916e4b3be1e44"
+      "chunk_hash": "078b1688a4dcb8ad4a81ebde5788d98c36a2ba197a298f96d33054122252476c"
     },
     {
       "index": 22,
       "name": "oisd-small-auto-022",
       "cloudflare_list_id": "7258bda8-a288-4767-b89b-32bd94bb807f",
       "item_count": 1000,
-      "chunk_hash": "5024d29af4f05fecdc0b2dac99359c22f78b1db0252c06b490331a3f89ca5c45"
+      "chunk_hash": "61c22a5cddd13bc8aedcf3de47136f7c748598d64c277a9f8cb612c27c96a325"
     },
     {
       "index": 23,
       "name": "oisd-small-auto-023",
       "cloudflare_list_id": "1ca06c75-163c-43b7-8dbe-8bb19cc4e7fc",
       "item_count": 1000,
-      "chunk_hash": "ac81fd308a141586646b5054984479913eef352129e4a1e0ca1f87632d50f367"
+      "chunk_hash": "94bc89c63f7d6ac9e6cb7d93c51dbe55e11224a86da21255544c717a24e2a9fb"
     },
     {
       "index": 24,
       "name": "oisd-small-auto-024",
       "cloudflare_list_id": "4acbe58d-987b-4d71-8430-b9acf9c2abc7",
       "item_count": 1000,
-      "chunk_hash": "81e40ccba4cb9a4744afa504ffce4448226730b923e274186eff2590d10ab792"
+      "chunk_hash": "4d9496b97894e3dd1aa5f5a7fd87dd539af00a516f53769ceb9cbda9c2e74000"
     },
     {
       "index": 25,
       "name": "oisd-small-auto-025",
       "cloudflare_list_id": "cba687c7-0805-4d04-b789-403fa0ad7508",
       "item_count": 1000,
-      "chunk_hash": "1827ff31b837d277e2b4050ac76d99bfc5d2f4ad0305b22d313e704d82b728b9"
+      "chunk_hash": "e688468f9f46ecda81e73924b42f386f7e155ffb98e79f770b0b0d92d52a4b84"
     },
     {
       "index": 26,
       "name": "oisd-small-auto-026",
       "cloudflare_list_id": "7b1d9c3e-facb-4f88-b551-f8eab1ccc75f",
       "item_count": 1000,
-      "chunk_hash": "aa8670b3639f93d96539efb98028d340a8c55dba7aaefb2e649f5eaad8fa8b3d"
+      "chunk_hash": "152ffeb2d5d0b762f53252356471b115b3398e676b323874774f8b8cd80a86da"
     },
     {
       "index": 27,
       "name": "oisd-small-auto-027",
       "cloudflare_list_id": "91652b91-bd57-40b0-ae3c-4af5b760c6bc",
       "item_count": 1000,
-      "chunk_hash": "5acd07c8bedfc6aafa46f4afb4150a7966bd5b23458e35e748b3d452f39fc8bd"
+      "chunk_hash": "5ebbfc0547a3474835a1f2b68f65c5c79d90a18f6f046bebbfdb409fdb5ef1fd"
     },
     {
       "index": 28,
       "name": "oisd-small-auto-028",
       "cloudflare_list_id": "e5b9881c-78f0-4b04-94ce-5a93ab56bb33",
       "item_count": 1000,
-      "chunk_hash": "d15d4e863fe222825dbdd54a29c35b574a736a3b471c0d2c1488d7a5e0332154"
+      "chunk_hash": "f58578ee8205102d14b9cd7c2e1d891b7ed30c350189ca00aa1c2606fcc59aef"
     },
     {
       "index": 29,
       "name": "oisd-small-auto-029",
       "cloudflare_list_id": "7e76fe51-0fb5-4767-9034-a203a20f44a6",
       "item_count": 1000,
-      "chunk_hash": "b58020808a5548589df40494b942a0cc38258130cdd644b2d8c49d58b5c96d95"
+      "chunk_hash": "1d0643a879a0caed1d4c8f985aa698912d12b5922f38947f9c71c4c564947a9e"
     },
     {
       "index": 30,
       "name": "oisd-small-auto-030",
       "cloudflare_list_id": "14349936-8a1b-475c-aaab-d71bd55b7e16",
       "item_count": 1000,
-      "chunk_hash": "3a2afaecfef463f47e622a2ff6d7eb6857e31f114af62f39fb1c75b3aae4f179"
+      "chunk_hash": "ec98c06ef35afe626d11e263774d1bf80e2fd07c01486d9c7f60c3903243680e"
     },
     {
       "index": 31,
       "name": "oisd-small-auto-031",
       "cloudflare_list_id": "966011b9-04eb-4079-b8f9-bdf438bd8f89",
       "item_count": 1000,
-      "chunk_hash": "c0f0e73481e0588c1f64c0ef9d6b426ee4cf2b73ee0eba0caafe567806821393"
+      "chunk_hash": "7207f67471028da206fc99140a28d3cd7c78b2535d727dc07b6e176f66ea0c45"
     },
     {
       "index": 32,
       "name": "oisd-small-auto-032",
       "cloudflare_list_id": "bb08c587-3540-41d3-b0f6-123cb45754d7",
       "item_count": 1000,
-      "chunk_hash": "ab17b8106f318ed6d32a09184601d3b5201e10dc6f80efac5b03d4a38d33ef40"
+      "chunk_hash": "3f4325cf4f7f04b460400990d2bfa59199ec068f55edaa0d6cc3ddf23a62d380"
     },
     {
       "index": 33,
       "name": "oisd-small-auto-033",
       "cloudflare_list_id": "9f889968-337f-418b-b2dc-638ec8b51ec3",
       "item_count": 1000,
-      "chunk_hash": "789f698059ffcb185a5b936f4222ee39c282f54c2db6630a3f6075195aa6334e"
+      "chunk_hash": "415fe25f14c76eb5eca68047791232c5c6a198daacdb1efd90217f722d88bc84"
     },
     {
       "index": 34,
       "name": "oisd-small-auto-034",
       "cloudflare_list_id": "9e58e670-0a66-4af4-bf9d-99cee2cb7c0b",
       "item_count": 1000,
-      "chunk_hash": "8fea0ce907e0cfef8fcfc582f20404060177cef22916015ab50df9e2129959f7"
+      "chunk_hash": "9ccea1d20759d854cd150df48541689d1a45fb12680beee13916c57f1117061b"
     },
     {
       "index": 35,
       "name": "oisd-small-auto-035",
       "cloudflare_list_id": "fc80a36b-50fa-4476-bbbe-8623e83250bd",
       "item_count": 1000,
-      "chunk_hash": "aca60fb1a8961acfa062ccc768c6f3cb81c8b14ca339831fb35dc4e7c643727b"
+      "chunk_hash": "1aea090f2331e8f3dcd071ff754d295cae4103f4c2abe450980d97ff4f04e9aa"
     },
     {
       "index": 36,
       "name": "oisd-small-auto-036",
       "cloudflare_list_id": "b59d43a2-ab85-4e50-bd6f-99e950e77c0f",
       "item_count": 1000,
-      "chunk_hash": "c32c6c1cf3cb837460b30eacb06821f7e1835349033ad80632794fa0ed358369"
+      "chunk_hash": "3f4b122da530530381779eab3c836508793b7100b6ff77efb9bef0b2a3c032df"
     },
     {
       "index": 37,
       "name": "oisd-small-auto-037",
       "cloudflare_list_id": "34b59fb5-2089-4f3c-b0ad-64b0314f1208",
       "item_count": 1000,
-      "chunk_hash": "5aac34dca891e40ec09d5521e55d06dcce49ac91dd4ce8c5b92bb76dc5d97a67"
+      "chunk_hash": "82422b39c269d926818983adb6fe4a609b8a640ed50453aa8c5a39d5c92002c6"
     },
     {
       "index": 38,
       "name": "oisd-small-auto-038",
       "cloudflare_list_id": "4e34c0c4-5d64-4480-866b-72910b46582e",
       "item_count": 1000,
-      "chunk_hash": "1bc677431e11a4aad5753719935431a652cad3f3e68a6f823814df1375cae167"
+      "chunk_hash": "791f8a026aea37780deced4efb599778e49766e009ebc21907c1766c309b3b2c"
     },
     {
       "index": 39,
       "name": "oisd-small-auto-039",
       "cloudflare_list_id": "de59d8e5-5710-4fce-a89d-1407ab855040",
       "item_count": 1000,
-      "chunk_hash": "f1beeb348b6db5c1108c19c9d37d971ad5b74a865f9f0ce4b644ae2c7be22749"
+      "chunk_hash": "f3e21c6c60978eac63ce6e66075bbf375b94419b027a087cc94b20878f08494c"
     },
     {
       "index": 40,
       "name": "oisd-small-auto-040",
       "cloudflare_list_id": "cab6256d-bdfe-4a0c-9c21-736df0da84de",
       "item_count": 1000,
-      "chunk_hash": "b0e97d942c77b703c7a18534381f6727ae8685e66e2c85979c6b134f5b63c08b"
+      "chunk_hash": "2e1a01eacdd1a8d5ef44aa95ee5eca7ef7ef774e5a3936cfb7109023f84f57d0"
     },
     {
       "index": 41,
       "name": "oisd-small-auto-041",
       "cloudflare_list_id": "ede14b6c-701e-44d8-aca0-2f2042a1049e",
       "item_count": 1000,
-      "chunk_hash": "724c694f15a62609a24bd1418e8dd687af5e8ede44ea3569a6190ec8455ae51b"
+      "chunk_hash": "a7c55c63cebaf28c830570de0ea0226c68b56a5ec557dc55324ac6d11f920b0f"
     },
     {
       "index": 42,
       "name": "oisd-small-auto-042",
       "cloudflare_list_id": "f6fb07ea-4abc-42a9-b318-459cded64eed",
       "item_count": 1000,
-      "chunk_hash": "3febac2ecfcc413be0fc22496b36cda050eb3e38385f6435c6c5dcbf76e4f1ac"
+      "chunk_hash": "e0bdf20ae0d98cfeb2db7bb9f2f23c5bb0a2532ab1bc4bdd2f7adf85459609cb"
     },
     {
       "index": 43,
       "name": "oisd-small-auto-043",
       "cloudflare_list_id": "e493424b-439d-48cc-ae99-4ed220d2efeb",
       "item_count": 1000,
-      "chunk_hash": "c10d9d005fd69d605eb1201552464fd657f2c7970739171fda0ff5361441a79f"
+      "chunk_hash": "b0ccf638f8642600f44575d803e10646f699052054255dc9e6cfa478cf245a5f"
     },
     {
       "index": 44,
       "name": "oisd-small-auto-044",
       "cloudflare_list_id": "56207d2f-9d4d-4a5c-a019-9c323a5e000d",
       "item_count": 1000,
-      "chunk_hash": "c63339bb0652078216e17ebde01186904d47fcd2e12ca3922c093237b80bdcb9"
+      "chunk_hash": "e8ff68883da93625dddf2e5310811b1d6925495351b4d351441cc2b9b89e13ab"
     },
     {
       "index": 45,
       "name": "oisd-small-auto-045",
       "cloudflare_list_id": "fe8c470b-91ed-4520-a53d-408d7bf233ee",
       "item_count": 1000,
-      "chunk_hash": "186cf64f91c13cf647df427f727682c4c21468bce3b6db45da8c1eb53829ede9"
+      "chunk_hash": "062c49f9f7994cfc8862e766c243ec4b772964dc38011aaf8fca07f9012d4387"
     },
     {
       "index": 46,
       "name": "oisd-small-auto-046",
       "cloudflare_list_id": "9457fe1b-36f8-42f9-8469-b8bfc3312f39",
       "item_count": 1000,
-      "chunk_hash": "7f7526b7af22022afac5c8e07ef1af9fe34dc368ebb18a4f879c28840a0e014b"
+      "chunk_hash": "dab0b1dbb519fa77ba7432dd1d762374bba02cfdc59594d9ff815e2ac0b0c13f"
     },
     {
       "index": 47,
       "name": "oisd-small-auto-047",
       "cloudflare_list_id": "aa5e6f1c-11c5-4f55-9b50-eb353c9464ca",
       "item_count": 1000,
-      "chunk_hash": "685622e3fe359de8a403715683620b1c319e21cd73bff756309940c47bd42260"
+      "chunk_hash": "210b8455fb1b792719abcc20de45f7637fc55a2b193f55bdad2cc60db0e1d9d2"
     },
     {
       "index": 48,
       "name": "oisd-small-auto-048",
       "cloudflare_list_id": "e15f854b-ab34-4bba-89ab-f0e72dafb376",
       "item_count": 1000,
-      "chunk_hash": "e27ac66bca5911c93ac0a467c326d900b22467750922a66cceda1e103e9d8b63"
+      "chunk_hash": "bc42c3c1a6003dd86e4d603ddfcd5c4ee458f216b191c7670f189fc1cd1d2b82"
     },
     {
       "index": 49,
       "name": "oisd-small-auto-049",
       "cloudflare_list_id": "d08a312c-e023-44db-b313-433ad77525b3",
       "item_count": 1000,
-      "chunk_hash": "80567f7aa7e679b70a754256932396dddb9a913eb285d0dde93f484f9d0f5929"
+      "chunk_hash": "d02891408be0e3e83a1d12215716ef83840b03bcfdacdc7865347a3593679cda"
     },
     {
       "index": 50,
       "name": "oisd-small-auto-050",
       "cloudflare_list_id": "704aba9e-6c19-4ffa-bdf9-26379aab1e03",
       "item_count": 1000,
-      "chunk_hash": "ef84e1bbff483f2474e1f7978c31f032e47b21c29baf3b2e4e034aa4d522a9f3"
+      "chunk_hash": "15d02ba9fd89cfdf1e9445aafdf8f9f7b212996e9cac22c7da7382e9eac1dc85"
     },
     {
       "index": 51,
       "name": "oisd-small-auto-051",
       "cloudflare_list_id": "c7696b0d-a224-4cd2-a9a4-456703f7702a",
       "item_count": 1000,
-      "chunk_hash": "fbd8332d50be90368cb5d9a3a2a48a94112148e013b347657ee355ffa6964eac"
+      "chunk_hash": "1dbb591d4816ddcfa5d4899a4c1c80bdbd2b8cf38eff575bfc57817ab8e8e774"
     },
     {
       "index": 52,
       "name": "oisd-small-auto-052",
       "cloudflare_list_id": "1e624dec-6e2a-4cc3-b481-0fd4f6a5d39a",
       "item_count": 1000,
-      "chunk_hash": "863a1280c2a4e31abc3df4ab58c439ccfa2d3e9ddae0a73779252fb618fe79af"
+      "chunk_hash": "266dab75fd10cfc84b4d071fba38b42b9e72af3e764ba1d2cee3ea599dc10cb5"
     },
     {
       "index": 53,
       "name": "oisd-small-auto-053",
       "cloudflare_list_id": "c3618ed4-b50e-4cc1-b6f7-54086d5fd87b",
       "item_count": 1000,
-      "chunk_hash": "348110058e5aeb0a214b7ea0a08ae3f4b088e6fcd106258d419a154d84a9b13c"
+      "chunk_hash": "4694258185b4a7608c8b5cb6f96645fcae12b0498be582a7f5a8c66fae61f7d5"
     },
     {
       "index": 54,
       "name": "oisd-small-auto-054",
       "cloudflare_list_id": "c6ee37ff-6dbb-4add-859f-726fc891f09a",
       "item_count": 1000,
-      "chunk_hash": "92bab2187773f8e91831b8727bcdd2ac63f195a197712f678db0989045939458"
+      "chunk_hash": "36bc71a3cda2c77c1b866af5f9af9a29d01150c0788779b7cc755bea48cd834b"
     },
     {
       "index": 55,
       "name": "oisd-small-auto-055",
       "cloudflare_list_id": "4315148f-b515-4257-9156-f7c441930c10",
       "item_count": 1000,
-      "chunk_hash": "c81ab773212d37f1e3308b2950d2f2a11ca282da66e133ed1c3afb6e0b766b91"
+      "chunk_hash": "9de614e2b3f5563e2bf224bcc5373606a5b03fa3ca7ee15f6c613b479ee6d152"
     },
     {
       "index": 56,
       "name": "oisd-small-auto-056",
       "cloudflare_list_id": "898c4004-c6a4-470f-90db-5329442d2c04",
       "item_count": 1000,
-      "chunk_hash": "59c707ba083c4624b0609733ab0642c00784239d964a11de9b3b7f16f648c711"
+      "chunk_hash": "a2757aa9fb560e47ec16378bc0c00429572350a1204fff90859e94bb66172b0d"
     },
     {
       "index": 57,
       "name": "oisd-small-auto-057",
       "cloudflare_list_id": "a07c1bb7-ef23-4ed4-a88e-0e8972594304",
       "item_count": 1000,
-      "chunk_hash": "7ffaa075ac9b0deedb1b8086572b8a046166b480fe81577b5c73a3424ee4f2f8"
+      "chunk_hash": "c27c40e3e6ef8c8fa204712976a76707ca200743800d1a08636773c8e6789672"
     },
     {
       "index": 58,
       "name": "oisd-small-auto-058",
       "cloudflare_list_id": "6c577c04-3a27-4eaf-82f2-3e9a8c53a182",
       "item_count": 1000,
-      "chunk_hash": "52248c29e974d20e471ae683e0a09649738ede8d64e09dced27fecba7ea58049"
+      "chunk_hash": "a53c496b9ef9ad12a49c9c71d071cd453b18e5c7f61c986b6d37405fbb6fe028"
     },
     {
       "index": 59,
       "name": "oisd-small-auto-059",
       "cloudflare_list_id": "bd0cf2f4-824a-4f12-989f-a716c9f6fe5b",
       "item_count": 1000,
-      "chunk_hash": "e019dd1a5bb004ecefc4371ef7488de1054a0b85e1f27e30672bb44bb2a97af4"
+      "chunk_hash": "275dee2fca9d1fc4e068bae8d8059a151374308f66c562b010480317678fcf60"
     },
     {
       "index": 60,
       "name": "oisd-small-auto-060",
       "cloudflare_list_id": "545963ee-de49-48ea-8cf3-742db5033d1b",
       "item_count": 1000,
-      "chunk_hash": "49efed192f26c218ba722c53d917814be76ddb452e337236472c9848190ed731"
+      "chunk_hash": "22325a244930733cad63e6bfb94a995dd0cdf8b29f612d405d58af4d557bbd3e"
     },
     {
       "index": 61,
       "name": "oisd-small-auto-061",
       "cloudflare_list_id": "0a62356c-049b-4373-9153-5692ce502cb2",
       "item_count": 1000,
-      "chunk_hash": "7954dcc465dd4108fa0b0a81682791c41a86fa4ca95ffcccfe0fa2e5d7abc49d"
+      "chunk_hash": "e6c6508141b79eb2bb7191f6f8a2269a60aac5d50b25e85c63eac46b29c5bc59"
     },
     {
       "index": 62,
       "name": "oisd-small-auto-062",
       "cloudflare_list_id": "fe0758b3-40f4-45b1-a5bc-2bbfc3788379",
       "item_count": 1000,
-      "chunk_hash": "9db600ec93e27ee036f79165a46f2fd360e96d2f8ff38283ccd4a012a0ab43bd"
+      "chunk_hash": "209b1299bd9796ca0d5a5948f9b6696013bf89e6b053dceb9bd801fd4abeb583"
     },
     {
       "index": 63,
       "name": "oisd-small-auto-063",
       "cloudflare_list_id": "c9578d3e-53a8-4b96-89f0-9d8b364ddaab",
       "item_count": 1000,
-      "chunk_hash": "f15bcd2da640690db455f24406d998948e8680c0f060caedad8c5396d9aa3ccc"
+      "chunk_hash": "82bf9c85bf543d827bcc41e79da377931f1c960df95db82c822270980f9f42d1"
     },
     {
       "index": 64,
       "name": "oisd-small-auto-064",
       "cloudflare_list_id": "28f8c680-c6a1-4850-b200-2724ad48cf63",
       "item_count": 1000,
-      "chunk_hash": "20b1f3668fba67857b22817c84b99cbbb8dc16e415a27000d722488150065f46"
+      "chunk_hash": "004568dd57d6c431b96dbd59edbe94767e1da0bc5adfc76ca115a9588c1bf701"
     },
     {
       "index": 65,
       "name": "oisd-small-auto-065",
       "cloudflare_list_id": "ba8d57b4-5bff-4e65-9841-f9d45230c8e9",
       "item_count": 1000,
-      "chunk_hash": "e7b848ba6f56cd41acd85578ce3d3ee88b18baf57fd3f9499ced51da49c3b907"
+      "chunk_hash": "d2092b438194ac8f31c5fb3f0211e6e06b5821373e5ae3dea26d501cca62f45a"
     },
     {
       "index": 66,
       "name": "oisd-small-auto-066",
       "cloudflare_list_id": "7e7e0ba4-df5e-4662-af1d-e6b73fe8fd72",
       "item_count": 1000,
-      "chunk_hash": "78b529d822fb879a9b23b2b86c10689e20fd2cef72ed280ea54e070da28c461f"
+      "chunk_hash": "9310585d567af57695b2e64e69b89472f0336d577bbc3f4dd9898da79406d1c3"
     },
     {
       "index": 67,
       "name": "oisd-small-auto-067",
       "cloudflare_list_id": "85a624a6-6257-44bd-804e-50234d6120d9",
       "item_count": 1000,
-      "chunk_hash": "beaa714d82d37b01484216512ebec863b0e2243eeb90b9dcc9a08ed664140899"
+      "chunk_hash": "0db157fc75a01b50c881e64df54928e75e74eea58c79405f6273a3c54ea11ca1"
     },
     {
       "index": 68,
       "name": "oisd-small-auto-068",
       "cloudflare_list_id": "62ef9981-716d-4004-b863-c994fb2a8dff",
       "item_count": 1000,
-      "chunk_hash": "17d8b9d8fd4f8ebf0fce1be5b025aee2597c7e9bd21f7afdc6a826f10ff69bb4"
+      "chunk_hash": "9ae45ab93c53485dc2c744f361f479c2dbd33f07c1cc3638bba7a7c95acea499"
     },
     {
       "index": 69,
       "name": "oisd-small-auto-069",
       "cloudflare_list_id": "5976931f-8429-4c35-8bc7-8e4eeea2c529",
       "item_count": 1000,
-      "chunk_hash": "0602c90a6edc0f73dcf119c4c0c2ba46aa4510372a8e1d3311e95ed2b39f610f"
+      "chunk_hash": "c284ba87dcf67cc581a995f48f64a9366429dbb588d4f18ba162fd94c52f2aa2"
     },
     {
       "index": 70,
       "name": "oisd-small-auto-070",
       "cloudflare_list_id": "8a41f356-e29f-46bd-b3db-7047d53e4277",
       "item_count": 1000,
-      "chunk_hash": "590bf20d4e5ddc4b708c6b374b5ccfcd424a960a3f53aa1c5f8fd1364015cd81"
+      "chunk_hash": "cdc597e46af21ae59395dd25f12b22eeeaf42254ca01097763ed5dd656f54570"
     },
     {
       "index": 71,
       "name": "oisd-small-auto-071",
       "cloudflare_list_id": "de99c38f-b764-490d-b2e4-03a203195e1f",
-      "item_count": 895,
-      "chunk_hash": "fb48ddfe25227e6da893b423e9e7bebd510d1f9a3b53372b8d44d30592220293"
+      "item_count": 1000,
+      "chunk_hash": "f0f493b327c721faa38bd45b570a883a50b02b0f39f17f2e49f841adc333f029"
+    },
+    {
+      "index": 72,
+      "name": "oisd-small-auto-072",
+      "cloudflare_list_id": "04a105df-4410-4fc3-895b-7a61c3121b00",
+      "item_count": 168,
+      "chunk_hash": "86199af3b1fd9d61aadd5b1e8ec7db6bfa566c9404ddd1335ca70b9dd6157f94"
     }
   ],
   "rule": {
